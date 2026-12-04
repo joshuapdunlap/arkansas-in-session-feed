@@ -1,0 +1,468 @@
+{
+  "session": "2027R",
+  "checkedAt": "2026-12-04T22:48:51.561+00:00",
+  "bills": [
+    {
+      "number": "HB1004",
+      "title": "TO AMEND THE LAW REGARDING THE RIGHTS OF PROPERTY OWNERS' ASSOCIATIONS AND HOMEOWNERS' ASSOCIATIONS IN RELATION TO THE SALE OF TAX-DELINQUENT LAND.",
+      "status": "House -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=HB1004",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1004.pdf",
+      "leadSponsor": "Paul Childress",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "House",
+          "date": "2026-11-20",
+          "time": "10:50:35 AM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ]
+    },
+    {
+      "number": "HB1005",
+      "title": "TO AMEND THE DEFINITION OF \"MENTALLY INCAPACITATED\" AS IT RELATES TO SEXUAL OFFENSES.",
+      "status": "House -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=HB1005",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1005.pdf",
+      "leadSponsor": "Ashley Hudson",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "House",
+          "date": "2026-11-20",
+          "time": "1:20:52 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ]
+    },
+    {
+      "number": "HB1006",
+      "title": "TO CREATE THE JACKSYN ACT; TO ESTABLISH YOUTH FIREWORK PROTECTION MEASURES IN THIS STATE; TO INCREASE THE AGE TO PURCHASE FIREWORKS; AND TO REQUIRE ADULT SUPERVISION OF MINORS USING FIREWORKS.",
+      "status": "House -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=HB1006",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1006.pdf",
+      "leadSponsor": "Lincoln Barnett",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "House",
+          "date": "2026-11-20",
+          "time": "2:20:39 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ]
+    },
+    {
+      "number": "HB1007",
+      "title": "TO CREATE THE JACKSYN ACT; TO ESTABLISH YOUTH FIREWORK PROTECTION MEASURES IN THIS STATE; TO INCREASE THE AGE TO PURCHASE FIREWORKS; AND TO REQUIRE ADULT ACCOMPANIMENT FOR CERTAIN PURCHASES OF FIREWORKS.",
+      "status": "House -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=HB1007",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1007.pdf",
+      "leadSponsor": "Lincoln Barnett",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "House",
+          "date": "2026-11-20",
+          "time": "2:23:04 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ]
+    },
+    {
+      "number": "HB1008",
+      "title": "TO AMEND THE MINIMUM WAGE ACT OF THE STATE OF ARKANSAS; TO CREATE THE UPLIFT ACT; AND TO RAISE THE MINIMUM WAGE RESULTING FROM INITIATED ACT 5 OF 2018.",
+      "status": "House -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=HB1008",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1008.pdf",
+      "leadSponsor": "Lincoln Barnett",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "House",
+          "date": "2026-11-20",
+          "time": "4:12:09 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ]
+    },
+    {
+      "number": "HB1009",
+      "title": "TO CREATE THE STEP UP ACT; AND TO RAISE THE MINIMUM WAGE RESULTING FROM INITIATED ACT 5 OF 2018.",
+      "status": "House -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=HB1009",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1009.pdf",
+      "leadSponsor": "Lincoln Barnett",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "House",
+          "date": "2026-11-20",
+          "time": "4:14:02 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ]
+    },
+    {
+      "number": "HB1010",
+      "title": "TO CREATE THE JUST WAGE ACT; TO AMEND THE LAW RESULTING FROM INITIATED ACT 5 OF 2018; AND TO REPEAL THE AUTHORIZATION TO PAY BELOW MINIMUM WAGE FOR CERTAIN EMPLOYEES AND EMPLOYERS.",
+      "status": "House -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=HB1010",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1010.pdf",
+      "leadSponsor": "Lincoln Barnett",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "House",
+          "date": "2026-11-20",
+          "time": "4:15:50 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ]
+    },
+    {
+      "number": "HB1011",
+      "title": "TO CREATE THE ATHLETICS, ACTIVITIES, AND COMPETITIVE EQUITY REFORM OF 2027 ACT.",
+      "status": "House -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=HB1011",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1011.pdf",
+      "leadSponsor": "Brit McKenzie",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "House",
+          "date": "2026-11-30",
+          "time": "1:19:09 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ]
+    },
+    {
+      "number": "HB1012",
+      "title": "TO CREATE THE VOLUNTEER HEALTHCARE SERVICES ACT.",
+      "status": "House -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=HB1012",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1012.pdf",
+      "leadSponsor": "Zack Gramlich",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "House",
+          "date": "2026-11-30",
+          "time": "2:36:09 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ]
+    },
+    {
+      "number": "HB1013",
+      "title": "TO AMEND THE ARKANSAS BRIGHTER FUTURE FUND PLAN ACT; AND TO ADOPT CHANGES IN FEDERAL LAW CONCERNING CERTAIN TAX-DEFERRED TUITION SAVINGS PROGRAMS.",
+      "status": "House -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=HB1013",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1013.pdf",
+      "leadSponsor": "David Ray",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "House",
+          "date": "2026-11-30",
+          "time": "3:09:41 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ]
+    },
+    {
+      "number": "HB1014",
+      "title": "TO CREATE THE INFLATION REDUCTION ACT OF 2027.",
+      "status": "House -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=HB1014",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1014.pdf",
+      "leadSponsor": "David Ray",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "House",
+          "date": "2026-12-01",
+          "time": "4:28:16 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ]
+    },
+    {
+      "number": "HB1015",
+      "title": "TO AMEND THE LAW CONCERNING VOTER REGISTRATION LISTS; AND TO PROVIDE COPIES OF DEATH CERTIFICATES TO THE SECRETARY OF STATE AND THE COUNTY CLERK.",
+      "status": "House -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=HB1015",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1015.pdf",
+      "leadSponsor": "Stetson Painter",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "House",
+          "date": "2026-12-04",
+          "time": "8:47:40 AM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ]
+    },
+    {
+      "number": "SB2",
+      "title": "TO REPEAL THE GENERATING ARKANSAS JOBS ACT OF 2025.",
+      "status": "Senate -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=SB2",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FSB2.pdf",
+      "leadSponsor": "Clint Penzo",
+      "additionalSponsors": "Missy Irvin, Ronald Caldwell, Jimmy Hickey, Jr, Terry Rice, Ricky Hill, Mark Johnson, Bryan King, Jamie Scott, Tara Shephard",
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "Senate",
+          "date": "2026-11-16",
+          "time": "3:07:20 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ]
+    },
+    {
+      "number": "SB3",
+      "title": "TO RESTRICT THE FUTURE LAND USE OF THE FRANKLIN COUNTY PROPERTY PURCHASED BY THE STATE FOR THE FUTURE SITE OF A CORRECTIONAL FACILITY; AND TO EXECUTE AND RECORD A RESTRICTIVE COVENANT TO RUN WITH THE LAND.",
+      "status": "Senate -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=SB3",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FSB3.pdf",
+      "leadSponsor": "Brad Simon",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "Senate",
+          "date": "2026-11-16",
+          "time": "3:20:51 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ]
+    },
+    {
+      "number": "SB4",
+      "title": "TO CREATE THE FOREIGN RESTRICTED ENDOWMENT INTEGRITY ACT.",
+      "status": "Senate -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=SB4",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FSB4.pdf",
+      "leadSponsor": "Dan Sullivan",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "Senate",
+          "date": "2026-11-17",
+          "time": "12:44:27 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ]
+    },
+    {
+      "number": "SB5",
+      "title": "TO AMEND THE ARKANSAS CHILDREN'S EDUCATIONAL FREEDOM ACCOUNT PROGRAM; AND TO REQUIRE A PARTICIPATING SCHOOL TO PROVIDE CERTAIN INSTRUCTION IN SOCIAL STUDIES.",
+      "status": "Senate -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=SB5",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FSB5.pdf",
+      "leadSponsor": "Dan Sullivan",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "Senate",
+          "date": "2026-11-17",
+          "time": "12:46:14 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ]
+    },
+    {
+      "number": "SB6",
+      "title": "TO PROVIDE ADDITIONAL FUNDING FOR COUNTIES USING CERTAIN STATE TAX REVENUES; TO CREATE THE BRING IT HOME FUND; AND TO DECLARE AN EMERGENCY.",
+      "status": "Senate -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=SB6",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FSB6.pdf",
+      "leadSponsor": "Bryan King",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "Senate",
+          "date": "2026-11-17",
+          "time": "12:47:46 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ]
+    },
+    {
+      "number": "SB7",
+      "title": "TO REMOVE THE APPLICATION OF ARKANSAS CONSTITUTION, AMENDMENT 33, TO THE BOARD OF TRUSTEES OF THE UNIVERSITY OF ARKANSAS OR ITS SUCCESSOR; AND AMENDING THE ARKANSAS CONSTITUTION UNDER ARKANSAS CONSTITUTION, ARTICLE 5, § 1.",
+      "status": "Senate -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=SB7",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FSB7.pdf",
+      "leadSponsor": "Bryan King",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "Senate",
+          "date": "2026-11-19",
+          "time": "3:11:08 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ]
+    },
+    {
+      "number": "SB8",
+      "title": "TO PROVIDE THAT BOARDS CHARGED WITH THE MANAGEMENT OF PENAL OR CORRECTIONAL INSTITUTIONS ARE NOT COVERED BY ARKANSAS CONSTITUTION, AMENDMENT 33; AND AMENDING THE ARKANSAS CONSTITUTION UNDER ARKANSAS CONSTITUTION, ARTICLE 5, § 1.",
+      "status": "Senate -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=SB8",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FSB8.pdf",
+      "leadSponsor": "Bryan King",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "Senate",
+          "date": "2026-11-19",
+          "time": "3:12:54 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ]
+    },
+    {
+      "number": "SB9",
+      "title": "TO TERMINATE THE ARKANSAS HEALTH AND OPPORTUNITY FOR ME PROGRAM; AND TO TRANSFER ALL BENEFICIARIES IN THE ARKANSAS HEALTH AND OPPORTUNITY FOR ME PROGRAM TO THE TRADITIONAL ARKANSAS MEDICAID PROGRAM.",
+      "status": "Senate -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=SB9",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FSB9.pdf",
+      "leadSponsor": "Bryan King",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "Senate",
+          "date": "2026-11-20",
+          "time": "11:22:55 AM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ]
+    },
+    {
+      "number": "SB10",
+      "title": "TO DIRECT THE SALE OF THE FRANKLIN COUNTY PROPERTY PURCHASED BY THE STATE FOR THE FUTURE SITE OF A CORRECTIONAL FACILITY.",
+      "status": "Senate -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=SB10",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FSB10.pdf",
+      "leadSponsor": "Bryan King",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "Senate",
+          "date": "2026-12-01",
+          "time": "2:34:49 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ]
+    },
+    {
+      "number": "SB11",
+      "title": "TO CREATE THE DATA CENTERS PAY THEIR WAY ACT; TO REQUIRE COMPUTATIONAL LOAD OWNERS AND OPERATORS TO PAY THE COST OF PROVIDING SERVICE TO A DATA CENTER FACILITY; AND TO PROHIBIT A UTILITY FROM PASSING ON THE COSTS OF A DATA CENTER.",
+      "status": "Senate -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=SB11",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FSB11.pdf",
+      "leadSponsor": "Jim Petty",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "Senate",
+          "date": "2026-12-02",
+          "time": "3:56:41 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ]
+    }
+  ]
+}
