@@ -9,7 +9,7 @@ import sys
 import tempfile
 import time
 from dataclasses import dataclass, field
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
 from urllib.error import HTTPError, URLError
@@ -41,12 +41,12 @@ class Element:
                 yield child
                 yield from child.descendants()
 
-    def text(self):
+    def text(self, *, skip=()):
         def parts(element):
             for child in element.children:
                 if isinstance(child, str):
                     yield child
-                elif child.tag not in ('script', 'style'):
+                elif child.tag not in ('script', 'style') and child.tag not in skip:
                     yield from parts(child)
 
         return ' '.join(''.join(parts(self)).split())
@@ -239,6 +239,91 @@ def parse_bill(html, number, members, *, session_label=SESSION_LABEL):
     }
 
 
+def calendar_url(start, end):
+    dates = urlencode({'meetingStartDate': start, 'meetingEndDate': end, 'nonleg': 0})
+    return f'{ARKLEG}/Calendars/Meetings?{SESSION_QUERY}&{dates}#meetingsAnchor'
+
+
+def parse_calendar(html, start, end):
+    elements = list(PageParser(html).root.descendants())
+    date_inputs = {element.attrs.get('id'): element.attrs.get('value')
+                   for element in elements if element.tag == 'input'}
+    if (not any(element.tag == 'h1' and element.text() == 'Meetings and Events' for element in elements)
+            or not any(element.attrs.get('class') == 'siteBienniumSessionName'
+                       and element.text() == SESSION_LABEL for element in elements)
+            or date_inputs.get('meetingStartDate') != start.isoformat()
+            or date_inputs.get('meetingEndDate') != end.isoformat()):
+        raise ValueError('Could not verify the official calendar date range and session')
+
+    grid = next((element for element in elements
+                 if element.attrs.get('id') == 'meetingBodyWrapper' and element.attrs.get('role') == 'grid'), None)
+    if grid is None:
+        if any(element.tag == 'p' and element.attrs.get('class') == 'errormessage'
+               and element.text().startswith('No events found from ') for element in elements):
+            return []
+        raise ValueError('Could not verify the official calendar results')
+
+    rows = [element for element in grid.descendants() if element.attrs.get('role') == 'row']
+    headers = [element.text() for element in rows[0].descendants()
+               if element.attrs.get('role') == 'columnheader'] if rows else []
+    count = grid.attrs.get('aria-rowcount') or ''
+    if (headers != ['Time', 'Committee & Room', 'Resources'] or not count.isdecimal()
+            or rows[-1].attrs.get('aria-rowindex') != count):
+        raise ValueError('Incomplete or unexpected official calendar grid')
+
+    meetings = []
+    meeting_date = None
+    for row in rows[1:]:
+        cells = grid_cells(row)
+        if len(cells) == 1:
+            meeting_date = datetime.strptime(cells[0].text(), '%A, %B %d, %Y').date()
+            if not start <= meeting_date <= end:
+                raise ValueError('Official meeting date is outside the requested range')
+            continue
+        if meeting_date is None or len(cells) != 3:
+            raise ValueError('Unexpected official calendar row')
+        clock, committee, resources = cells
+        name = next((element.text() for element in committee.descendants() if element.tag == 'b'), '')
+        if not name:
+            raise ValueError('Official calendar row is missing a meeting name')
+        time_label = clock.text(skip=('dialog',)) or None
+        location = committee.text(skip=('b',)) or None
+        agenda = next((url for anchor, url in links(resources)
+                       if re.fullmatch(r'calendarAgenda\d+', anchor.attrs.get('id') or '')
+                       and parse_qs(urlsplit(url).query).get('path', [''])[0].lower().endswith('.pdf')), None)
+        meetings.append({
+            'date': meeting_date.isoformat(),
+            'title': name,
+            'time': time_label,
+            'location': location,
+            'recordUrl': calendar_url(meeting_date, meeting_date),
+            'agendaUrl': agenda,
+        })
+    if not meetings:
+        raise ValueError('The official calendar grid contained no meeting rows')
+    return meetings
+
+
+def calendar_fields(request, previous, now):
+    # The window includes the current Arkansas date on either side of UTC midnight.
+    start = now.date() - timedelta(days=1)
+    end = start + timedelta(days=13)
+    url = calendar_url(start, end)
+    try:
+        meetings = parse_calendar(request.get(url.split('#', 1)[0]).decode('utf-8-sig'), start, end)
+    except (OSError, ValueError) as error:
+        logging.warning('Calendar refresh unavailable. %s', error)
+        return {'calendar': previous, 'calendarRefreshFailed': True}
+    logging.info('Verified %s calendar entries from %s to %s', len(meetings), start, end)
+    return {'calendar': {
+        'checkedAt': datetime.now(timezone.utc).isoformat(timespec='milliseconds'),
+        'startDate': start.isoformat(),
+        'endDate': end.isoformat(),
+        'recordUrl': url,
+        'meetings': meetings,
+    }}
+
+
 def write_json(path, data, *, indent=None):
     path.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.NamedTemporaryFile(mode='w', encoding='utf-8', dir=path.parent,
@@ -302,6 +387,7 @@ class OfficialRequests:
 def refresh():
     request = OfficialRequests()
     numbers = inventory_from_export(request.get(INVENTORY_URL))
+    previous = {}
     if OUTPUT.exists():
         previous = json.loads(OUTPUT.read_text(encoding='utf-8'))
         missing = {bill['number'] for bill in previous['bills']} - numbers
@@ -317,10 +403,12 @@ def refresh():
             raise ValueError(f'{number}: {error}') from error
         logging.info('Verified %s', number)
 
+    calendar = calendar_fields(request, previous.get('calendar'), datetime.now(timezone.utc))
     write_json(OUTPUT, {
         'session': SESSION,
         'checkedAt': datetime.now(timezone.utc).isoformat(timespec='milliseconds'),
         'bills': bills,
+        **calendar,
     }, indent=2)
     logging.info('Published %s verified measures to %s', len(bills), OUTPUT)
 
