@@ -1,6 +1,6 @@
 {
   "session": "2027R",
-  "checkedAt": "2026-12-04T23:03:05.628+00:00",
+  "checkedAt": "2026-12-04T23:39:29.877+00:00",
   "bills": [
     {
       "number": "HB1004",
@@ -464,5 +464,213 @@
         }
       ]
     }
-  ]
+  ],
+  "calendar": {
+    "checkedAt": "2026-12-04T23:39:29.877+00:00",
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-16",
+    "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-03&meetingEndDate=2026-12-16&nonleg=0#meetingsAnchor",
+    "meetings": [
+      {
+        "date": "2026-12-03",
+        "title": "AGRICULTURE, FORESTRY & ECONOMIC DEVELOPMENT-SENATE & HOUSE",
+        "time": "10:30 AM",
+        "location": "Hot Springs Convention Center, 134 Convention Blvd, Rooms 208-209, Hot Springs",
+        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-03&meetingEndDate=2026-12-03&nonleg=0#meetingsAnchor",
+        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F470%2F28081%2F28081.pdf"
+      },
+      {
+        "date": "2026-12-03",
+        "title": "LEGISLATIVE JOINT AUDITING - EXECUTIVE COMMITTEE",
+        "time": "11:30 AM",
+        "location": "Room 104",
+        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-03&meetingEndDate=2026-12-03&nonleg=0#meetingsAnchor",
+        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F906%2F28085%2F28085.pdf"
+      },
+      {
+        "date": "2026-12-03",
+        "title": "LEGISLATIVE JOINT AUDITING - EDUCATIONAL INSTITUTIONS",
+        "time": "1:30 PM",
+        "location": "Room 149",
+        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-03&meetingEndDate=2026-12-03&nonleg=0#meetingsAnchor",
+        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F930%2F28088%2F28088.pdf"
+      },
+      {
+        "date": "2026-12-03",
+        "title": "LEGISLATIVE JOINT AUDITING - COUNTIES AND MUNICIPALITIES",
+        "time": "1:30 PM",
+        "location": "Room 151",
+        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-03&meetingEndDate=2026-12-03&nonleg=0#meetingsAnchor",
+        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F910%2F28086%2F28086.pdf"
+      },
+      {
+        "date": "2026-12-03",
+        "title": "LEGISLATIVE JOINT AUDITING - STATE AGENCIES",
+        "time": "1:30 PM",
+        "location": "Room 171",
+        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-03&meetingEndDate=2026-12-03&nonleg=0#meetingsAnchor",
+        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F920%2F28087%2F28087.pdf"
+      },
+      {
+        "date": "2026-12-04",
+        "title": "LEGISLATIVE JOINT AUDITING",
+        "time": "9:00 AM",
+        "location": "Room A, MAC",
+        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-04&meetingEndDate=2026-12-04&nonleg=0#meetingsAnchor",
+        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F905%2F28089%2F28089.pdf"
+      },
+      {
+        "date": "2026-12-04",
+        "title": "CHILDREN AND YOUTH COMMITTEE - SENATE & AGING, CHILDREN AND YOUTH, & LEGISLATIVE AFFAIRS - HOUSE",
+        "time": "1:00 PM",
+        "location": "Room A, MAC",
+        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-04&meetingEndDate=2026-12-04&nonleg=0#meetingsAnchor",
+        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F550%2F28075%2F28075.pdf"
+      },
+      {
+        "date": "2026-12-06",
+        "title": "HOUSE LEGISLATIVE INSTITUTE",
+        "time": "All Day",
+        "location": "House Chamber",
+        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-06&meetingEndDate=2026-12-06&nonleg=0#meetingsAnchor",
+        "agendaUrl": null
+      },
+      {
+        "date": "2026-12-07",
+        "title": "HOUSE LEGISLATIVE INSTITUTE",
+        "time": "All Day",
+        "location": "House Chamber",
+        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-07&meetingEndDate=2026-12-07&nonleg=0#meetingsAnchor",
+        "agendaUrl": null
+      },
+      {
+        "date": "2026-12-08",
+        "title": "HOUSE LEGISLATIVE INSTITUTE",
+        "time": "All Day",
+        "location": "House Chamber",
+        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-08&meetingEndDate=2026-12-08&nonleg=0#meetingsAnchor",
+        "agendaUrl": null
+      },
+      {
+        "date": "2026-12-09",
+        "title": "HOUSE LEGISLATIVE INSTITUTE",
+        "time": "All Day",
+        "location": "House Chamber",
+        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-09&meetingEndDate=2026-12-09&nonleg=0#meetingsAnchor",
+        "agendaUrl": null
+      },
+      {
+        "date": "2026-12-10",
+        "title": "HOUSE LEGISLATIVE INSTITUTE",
+        "time": "All Day",
+        "location": "House Chamber",
+        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-10&meetingEndDate=2026-12-10&nonleg=0#meetingsAnchor",
+        "agendaUrl": null
+      },
+      {
+        "date": "2026-12-11",
+        "title": "PUBLIC HEALTH, WELFARE AND LABOR COMMITTEE - SENATE AND HOUSE",
+        "time": "11:00 AM",
+        "location": "Room A, MAC",
+        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-11&meetingEndDate=2026-12-11&nonleg=0#meetingsAnchor",
+        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F430%2F28142%2F28142.pdf"
+      },
+      {
+        "date": "2026-12-14",
+        "title": "* CHRISTMAS IN THE CAPITOL TOY DRIVE",
+        "time": "10:00 AM",
+        "location": "OSC",
+        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-14&meetingEndDate=2026-12-14&nonleg=0#meetingsAnchor",
+        "agendaUrl": null
+      },
+      {
+        "date": "2026-12-14",
+        "title": "ALC - HOSPITAL, MEDICAID, & DEVELOPMENTAL DISABILITIES STUDY SUBCOMMITTEE",
+        "time": "10:30 AM",
+        "location": "Room A, MAC",
+        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-14&meetingEndDate=2026-12-14&nonleg=0#meetingsAnchor",
+        "agendaUrl": null
+      },
+      {
+        "date": "2026-12-14",
+        "title": "JUDICIARY COMMITTEE - SENATE AND HOUSE",
+        "time": "1:00 PM",
+        "location": "Ouachita River Correctional Unit, 100 Walco Lane, Malvern",
+        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-14&meetingEndDate=2026-12-14&nonleg=0#meetingsAnchor",
+        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F420%2F28076%2F28076.pdf"
+      },
+      {
+        "date": "2026-12-14",
+        "title": "ALC - CLAIMS REVIEW/LITIGATION REPORTS OVERSIGHT",
+        "time": "1:30 PM",
+        "location": "Room B, MAC",
+        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-14&meetingEndDate=2026-12-14&nonleg=0#meetingsAnchor",
+        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F004%2F28064%2F28064.pdf"
+      },
+      {
+        "date": "2026-12-14",
+        "title": "ALC-GAME & FISH/STATE POLICE",
+        "time": "3:00 PM",
+        "location": "Room B, MAC",
+        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-14&meetingEndDate=2026-12-14&nonleg=0#meetingsAnchor",
+        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F008%2F28084%2F28084.pdf"
+      },
+      {
+        "date": "2026-12-15",
+        "title": "ALC - PEER",
+        "time": "10:00 AM",
+        "location": "Room A, MAC",
+        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-15&meetingEndDate=2026-12-15&nonleg=0#meetingsAnchor",
+        "agendaUrl": null
+      },
+      {
+        "date": "2026-12-15",
+        "title": "ALC - REVIEW",
+        "time": "1:30 PM",
+        "location": "Room A, MAC",
+        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-15&meetingEndDate=2026-12-15&nonleg=0#meetingsAnchor",
+        "agendaUrl": null
+      },
+      {
+        "date": "2026-12-15",
+        "title": "ALC-HIGHWAY COMMISSION REVIEW AND ADVISORY SUBCOMMITTEE",
+        "time": "3:00 PM",
+        "location": "Room B, MAC",
+        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-15&meetingEndDate=2026-12-15&nonleg=0#meetingsAnchor",
+        "agendaUrl": null
+      },
+      {
+        "date": "2026-12-16",
+        "title": "ALC-MEDICAL MARIJUANA OVERSIGHT SUBCOMMITTEE",
+        "time": "9:00 AM",
+        "location": "Room B, MAC",
+        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-16&meetingEndDate=2026-12-16&nonleg=0#meetingsAnchor",
+        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F051%2F28127%2F28127.pdf"
+      },
+      {
+        "date": "2026-12-16",
+        "title": "ALC - STATE INSURANCE PROGRAMS OVERSIGHT SUBCOMMITTEE",
+        "time": "11:00 AM",
+        "location": "Room A, MAC",
+        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-16&meetingEndDate=2026-12-16&nonleg=0#meetingsAnchor",
+        "agendaUrl": null
+      },
+      {
+        "date": "2026-12-16",
+        "title": "ALC - PERSONNEL",
+        "time": "1:30 PM",
+        "location": "Room A, MAC",
+        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-16&meetingEndDate=2026-12-16&nonleg=0#meetingsAnchor",
+        "agendaUrl": null
+      },
+      {
+        "date": "2026-12-16",
+        "title": "ALC - LOTTERY OVERSIGHT SUBCOMMITTEE",
+        "time": "3:00 PM",
+        "location": "Room B, MAC",
+        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-16&meetingEndDate=2026-12-16&nonleg=0#meetingsAnchor",
+        "agendaUrl": null
+      }
+    ]
+  }
 }
