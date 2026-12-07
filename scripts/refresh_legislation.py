@@ -12,6 +12,7 @@ from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
+from ssl import SSLEOFError
 from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qs, urlencode, urljoin, urlsplit
 from urllib.request import Request, urlopen
@@ -355,33 +356,42 @@ class OfficialRequests:
             headers['If-None-Match'] = cached['etag']
         if cached.get('lastModified'):
             headers['If-Modified-Since'] = cached['lastModified']
-        time.sleep(max(0.0, 1.0 - (time.monotonic() - self.last_request)))
-        self.last_request = time.monotonic()
-        try:
-            with urlopen(Request(url, headers=headers), timeout=20) as response:
-                source = urlsplit(response.url)
-                if source.scheme != 'https' or source.hostname not in (
-                    'arkleg.state.ar.us', 'www.arkleg.state.ar.us', 'webftp.blr.arkansas.gov',
-                ):
-                    raise ValueError('The request redirected outside the official legislative sites')
-                body = response.read(8_000_001)
-                if not body or len(body) > 8_000_000:
-                    raise ValueError('Unexpected response size')
-                write_json(cache_path, {
-                    'etag': response.headers.get('ETag'),
-                    'lastModified': response.headers.get('Last-Modified'),
-                    'body': base64.b64encode(body).decode('ascii'),
-                })
-                return body
-        except HTTPError as error:
-            if error.code == 304 and cached_body is not None:
-                return cached_body
-            detail = f'HTTP {error.code}'
-            if retry_after := error.headers.get('Retry-After'):
-                detail += f' (Retry-After: {retry_after})'
-            raise ValueError(f'{url}: {detail}') from error
-        except (URLError, TimeoutError) as error:
-            raise ValueError(f'{url}: {error}') from error
+        retry_delays = iter((2, 5))
+        while True:
+            time.sleep(max(0.0, 1.0 - (time.monotonic() - self.last_request)))
+            self.last_request = time.monotonic()
+            try:
+                with urlopen(Request(url, headers=headers), timeout=20) as response:
+                    source = urlsplit(response.url)
+                    if source.scheme != 'https' or source.hostname not in (
+                        'arkleg.state.ar.us', 'www.arkleg.state.ar.us', 'webftp.blr.arkansas.gov',
+                    ):
+                        raise ValueError('The request redirected outside the official legislative sites')
+                    body = response.read(8_000_001)
+                    if not body or len(body) > 8_000_000:
+                        raise ValueError('Unexpected response size')
+                break
+            except HTTPError as error:
+                if error.code == 304 and cached_body is not None:
+                    return cached_body
+                detail = f'HTTP {error.code}'
+                if retry_after := error.headers.get('Retry-After'):
+                    detail += f' (Retry-After: {retry_after})'
+                raise ValueError(f'{url}: {detail}') from error
+            except (URLError, ConnectionError, TimeoutError, SSLEOFError) as error:
+                reason = error.reason if isinstance(error, URLError) else error
+                delay = next(retry_delays, None)
+                if delay is None or not isinstance(reason, (ConnectionError, TimeoutError, SSLEOFError)):
+                    raise ValueError(f'{url}: {error}') from error
+                logging.warning('Connection interrupted for %s. Retrying in %ss. %s', url, delay, error)
+                time.sleep(delay)
+
+        write_json(cache_path, {
+            'etag': response.headers.get('ETag'),
+            'lastModified': response.headers.get('Last-Modified'),
+            'body': base64.b64encode(body).decode('ascii'),
+        })
+        return body
 
 
 def refresh():

@@ -1,7 +1,10 @@
 import unittest
+from io import BytesIO
 from pathlib import Path
+from ssl import SSLCertVerificationError, SSLEOFError
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
+from urllib.error import HTTPError, URLError
 
 from scripts import refresh_legislation
 from scripts.refresh_legislation import inventory_from_export, parse_bill
@@ -58,6 +61,63 @@ class RefreshLegislationTests(unittest.TestCase):
             parse_bill(html, 'SB4', {})
         with self.assertRaisesRegex(ValueError, 'session'):
             parse_bill(html.replace('Session, 2027', 'Session, 2025'), 'SB3', {})
+
+    def test_transient_tls_eof_retries_the_same_request_and_caches_the_response(self):
+        url = refresh_legislation.MEMBERS_URL
+        response = BytesIO(b'official member directory')
+        response.url = url
+        response.headers = {'ETag': '"verified"'}
+        aborted = URLError(SSLEOFError(8, 'unexpected EOF while reading'))
+        with TemporaryDirectory() as directory, patch.object(
+            refresh_legislation, 'CACHE', Path(directory),
+        ), patch.object(
+            refresh_legislation, 'urlopen', side_effect=[aborted, response],
+        ) as fetch, patch.object(refresh_legislation.time, 'sleep') as sleep, self.assertLogs(level='WARNING') as logs:
+            self.assertEqual(refresh_legislation.OfficialRequests().get(url), b'official member directory')
+            self.assertEqual(fetch.call_count, 2)
+            for request_call in fetch.call_args_list:
+                self.assertEqual(request_call.args[0].full_url, url)
+                self.assertEqual(request_call.kwargs, {'timeout': 20})
+            self.assertEqual(len(list(Path(directory).glob('*.json'))), 1)
+            sleep.assert_any_call(2)
+            self.assertIn('Retrying in 2s', logs.output[0])
+
+    def test_exhausted_connection_retries_keep_the_published_snapshot(self):
+        with TemporaryDirectory() as directory:
+            output = Path(directory) / '2027R.json'
+            previous = '{"bills":[{"number":"SB3"}]}\n'
+            output.write_text(previous, encoding='utf-8')
+            with patch.object(refresh_legislation, 'OUTPUT', output), patch.object(
+                refresh_legislation, 'CACHE', Path(directory) / 'cache',
+            ), patch.object(
+                refresh_legislation, 'urlopen', side_effect=TimeoutError('timed out'),
+            ) as fetch, patch.object(refresh_legislation.time, 'sleep') as sleep, self.assertLogs(level='WARNING') as logs:
+                with self.assertRaisesRegex(ValueError, 'timed out'):
+                    refresh_legislation.refresh()
+                self.assertEqual(fetch.call_count, 3)
+                sleep.assert_any_call(2)
+                sleep.assert_any_call(5)
+                self.assertEqual(len(logs.output), 2)
+            self.assertEqual(output.read_text(encoding='utf-8'), previous)
+            self.assertFalse((Path(directory) / 'cache').exists())
+
+    def test_access_denials_rate_limits_and_certificate_errors_are_not_retried(self):
+        url = refresh_legislation.MEMBERS_URL
+        errors = [
+            (HTTPError(url, 403, 'Forbidden', {}, None), 'HTTP 403'),
+            (HTTPError(url, 429, 'Too Many Requests', {'Retry-After': '60'}, None), 'Retry-After: 60'),
+            (URLError(SSLCertVerificationError(1, 'certificate verify failed')), 'certificate verify failed'),
+        ]
+        with TemporaryDirectory() as directory, patch.object(
+            refresh_legislation, 'CACHE', Path(directory),
+        ), patch.object(refresh_legislation.time, 'sleep'):
+            for error, message in errors:
+                with self.subTest(message=message), patch.object(
+                    refresh_legislation, 'urlopen', side_effect=error,
+                ) as fetch:
+                    with self.assertRaisesRegex(ValueError, message):
+                        refresh_legislation.OfficialRequests().get(url)
+                    fetch.assert_called_once()
 
     def test_refresh_does_not_replace_the_snapshot_after_a_source_failure(self):
         with TemporaryDirectory() as directory:
