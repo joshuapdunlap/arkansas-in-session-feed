@@ -1,6 +1,6 @@
 {
   "session": "2027R",
-  "checkedAt": "2026-12-05T07:39:06.288+00:00",
+  "checkedAt": "2026-12-07T08:00:00.960+00:00",
   "bills": [
     {
       "number": "HB1004",
@@ -466,27 +466,11 @@
     }
   ],
   "calendar": {
-    "checkedAt": "2026-12-05T07:39:06.288+00:00",
-    "startDate": "2026-12-04",
-    "endDate": "2026-12-17",
-    "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-04&meetingEndDate=2026-12-17&nonleg=0#meetingsAnchor",
+    "checkedAt": "2026-12-07T08:00:00.960+00:00",
+    "startDate": "2026-12-06",
+    "endDate": "2026-12-19",
+    "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-06&meetingEndDate=2026-12-19&nonleg=0#meetingsAnchor",
     "meetings": [
-      {
-        "date": "2026-12-04",
-        "title": "LEGISLATIVE JOINT AUDITING",
-        "time": "9:00 AM",
-        "location": "Room A, MAC",
-        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-04&meetingEndDate=2026-12-04&nonleg=0#meetingsAnchor",
-        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F905%2F28089%2F28089.pdf"
-      },
-      {
-        "date": "2026-12-04",
-        "title": "CHILDREN AND YOUTH COMMITTEE - SENATE & AGING, CHILDREN AND YOUTH, & LEGISLATIVE AFFAIRS - HOUSE",
-        "time": "1:00 PM",
-        "location": "Room A, MAC",
-        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-04&meetingEndDate=2026-12-04&nonleg=0#meetingsAnchor",
-        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F550%2F28075%2F28075.pdf"
-      },
       {
         "date": "2026-12-06",
         "title": "HOUSE LEGISLATIVE INSTITUTE",
@@ -653,6 +637,14 @@
         "time": "Meeting Cancelled",
         "location": null,
         "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-17&meetingEndDate=2026-12-17&nonleg=0#meetingsAnchor",
+        "agendaUrl": null
+      },
+      {
+        "date": "2026-12-18",
+        "title": "ARKANSAS LEGISLATIVE COUNCIL (ALC)",
+        "time": "9:00 AM",
+        "location": "Room A, MAC",
+        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-18&meetingEndDate=2026-12-18&nonleg=0#meetingsAnchor",
         "agendaUrl": null
       }
     ]
