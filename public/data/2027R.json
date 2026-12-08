@@ -1,6 +1,6 @@
 {
   "session": "2027R",
-  "checkedAt": "2026-12-07T08:00:00.960+00:00",
+  "checkedAt": "2026-12-08T10:53:33.310+00:00",
   "bills": [
     {
       "number": "HB1004",
@@ -255,6 +255,111 @@
       ]
     },
     {
+      "number": "HB1016",
+      "title": "TO CREATE A SALES AND USE TAX EXEMPTION FOR SALES OF MATERIALS USED TO MAKE PENS AND TRAPS FOR FERAL HOGS.",
+      "status": "House -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=HB1016",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1016.pdf",
+      "leadSponsor": "DeAnn Vaught",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "House",
+          "date": "2026-12-07",
+          "time": "9:10:24 AM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ]
+    },
+    {
+      "number": "HB1017",
+      "title": "TO MANDATE COVERAGE FOR COOLING SYSTEMS USED IN CONNECTION WITH CANCER CHEMOTHERAPY TREATMENT.",
+      "status": "House -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=HB1017",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1017.pdf",
+      "leadSponsor": "DeAnn Vaught",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "House",
+          "date": "2026-12-07",
+          "time": "9:11:45 AM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ]
+    },
+    {
+      "number": "HB1018",
+      "title": "TO PROHIBIT A SCHOOL FROM SERVING OR SELLING ULTRA-PROCESSED FOOD ON THE SCHOOL CAMPUS DURING THE NORMAL SCHOOL DAY.",
+      "status": "House -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=HB1018",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1018.pdf",
+      "leadSponsor": "DeAnn Vaught",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "House",
+          "date": "2026-12-07",
+          "time": "9:12:03 AM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ]
+    },
+    {
+      "number": "HB1019",
+      "title": "TO CREATE A SALES AND USE TAX EXEMPTION FOR CERTAIN PURCHASES RELATED TO FENCING MATERIALS, TRACTOR PARTS AND SERVICES, GRAIN BIN ELEVATOR PARTS AND SERVICES, AND FORESTRY EQUIPMENT AND MACHINERY PARTS AND SERVICES.",
+      "status": "House -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=HB1019",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1019.pdf",
+      "leadSponsor": "DeAnn Vaught",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "House",
+          "date": "2026-12-07",
+          "time": "12:49:41 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ]
+    },
+    {
+      "number": "HB1020",
+      "title": "TO CREATE SALES AND USE TAX EXEMPTIONS RELATED TO AGRICULTURE; AND TO CREATE A SALES AND USE TAX EXEMPTION FOR CERTAIN PURCHASES RELATED TO FENCING MATERIALS.",
+      "status": "House -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=HB1020",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1020.pdf",
+      "leadSponsor": "DeAnn Vaught",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "House",
+          "date": "2026-12-07",
+          "time": "12:54:41 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ]
+    },
+    {
       "number": "SB2",
       "title": "TO REPEAL THE GENERATING ARKANSAS JOBS ACT OF 2025.",
       "status": "Senate -- Filed",
@@ -466,19 +571,11 @@
     }
   ],
   "calendar": {
-    "checkedAt": "2026-12-07T08:00:00.960+00:00",
-    "startDate": "2026-12-06",
-    "endDate": "2026-12-19",
-    "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-06&meetingEndDate=2026-12-19&nonleg=0#meetingsAnchor",
+    "checkedAt": "2026-12-08T10:53:33.310+00:00",
+    "startDate": "2026-12-07",
+    "endDate": "2026-12-20",
+    "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-07&meetingEndDate=2026-12-20&nonleg=0#meetingsAnchor",
     "meetings": [
-      {
-        "date": "2026-12-06",
-        "title": "HOUSE LEGISLATIVE INSTITUTE",
-        "time": "All Day",
-        "location": "House Chamber",
-        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-06&meetingEndDate=2026-12-06&nonleg=0#meetingsAnchor",
-        "agendaUrl": null
-      },
       {
         "date": "2026-12-07",
         "title": "HOUSE LEGISLATIVE INSTITUTE",
@@ -533,7 +630,7 @@
         "time": "10:30 AM",
         "location": "Room A, MAC",
         "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-14&meetingEndDate=2026-12-14&nonleg=0#meetingsAnchor",
-        "agendaUrl": null
+        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F083%2F28130%2F28130.pdf"
       },
       {
         "date": "2026-12-14",
