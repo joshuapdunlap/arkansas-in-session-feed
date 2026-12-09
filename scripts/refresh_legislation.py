@@ -17,6 +17,11 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qs, urlencode, urljoin, urlsplit
 from urllib.request import Request, urlopen
 
+if __package__:
+    from .bill_text import compare_body, official_purposes, read_bill_pdf
+else:
+    from bill_text import compare_body, official_purposes, read_bill_pdf
+
 ROOT = Path(__file__).resolve().parents[1]
 SESSION = '2027R'
 ARKLEG = 'https://arkleg.state.ar.us'
@@ -194,10 +199,10 @@ def parse_history(elements):
     raise ValueError('Could not verify the official action history')
 
 
-def parse_bill(html, number, members, *, session_label=SESSION_LABEL):
+def parse_bill(html, number, members, *, session_label=SESSION_LABEL, session=SESSION):
     elements = list(PageParser(html).root.descendants())
     source_session = next((element.text() for element in elements
-                           if element.attrs.get('class') == 'siteBienniumSessionName'), '')
+                           if 'siteBienniumSessionName' in (element.attrs.get('class') or '').split()), '')
     if source_session != session_label:
         raise ValueError(f'Official page session could not be verified for {number}')
     heading = next((element.text() for element in elements if element.tag == 'h1'), '')
@@ -213,8 +218,25 @@ def parse_bill(html, number, members, *, session_label=SESSION_LABEL):
     if 'bill number' not in facts:
         raise ValueError(f'Official bill detail grid is missing for {number}')
     actions = parse_history(elements)
+    version_history_url = None
+    amendments = {}
+    query = urlencode({'ddBienniumSession': f'{session[:4]}/{session}', 'id': number})
+    for _, url in links_from_elements(elements):
+        path = urlsplit(url).path.lower()
+        params = parse_qs(urlsplit(url).query)
+        if (path == '/bills/previousversions' and params.get('id') == [number] and
+                params.get('ddBienniumSession') == [f'{session[:4]}/{session}']):
+            version_history_url = url
+        pdf_path = params.get('path', [''])[0]
+        match = re.fullmatch(rf'/AMEND/{session}/Public/{number}-([HS]\d+)\.pdf', pdf_path, re.I)
+        if match:
+            amendments[match[1].upper()] = url
     referrals = []
     for action in actions:
+        amendment = re.match(r'^Amendment No\.\s+(\d+)\b', action['action'] or '', re.I)
+        chamber = {'House': 'H', 'Senate': 'S'}.get(action['chamber'])
+        if amendment and chamber and (url := amendments.get(f'{chamber}{amendment[1]}')):
+            action['amendmentUrl'] = url
         referred = re.search(r'\breferred to (?:the Committee on )?(.+)$',
                              action['action'] or '', re.IGNORECASE)
         if referred:
@@ -229,7 +251,7 @@ def parse_bill(html, number, members, *, session_label=SESSION_LABEL):
         'number': number,
         'title': heading.removeprefix(prefix),
         'status': fact('status'),
-        'recordUrl': f'{ARKLEG}/Bills/Detail?{SESSION_QUERY}&{urlencode({"id": number})}',
+        'recordUrl': f'{ARKLEG}/Bills/Detail?{query}',
         'textUrl': next((url for _, url in links(facts['bill number'])
                          if parse_qs(urlsplit(url).query).get('path', [''])[0].lower().endswith('.pdf')), None),
         'leadSponsor': names_in(facts.get('lead sponsor'), members),
@@ -237,7 +259,79 @@ def parse_bill(html, number, members, *, session_label=SESSION_LABEL):
         'committee': fact('committee'),
         'committeeReferrals': referrals,
         'actions': actions,
+        **({'versionHistoryUrl': version_history_url} if version_history_url else {}),
     }
+
+
+def links_from_elements(elements):
+    for anchor in elements:
+        if anchor.tag == 'a' and (href := anchor.attrs.get('href')) and (url := official_url(href)):
+            yield anchor, url
+
+
+def parse_versions(html, number, session, session_label):
+    elements = list(PageParser(html).root.descendants())
+    if (not any(node.tag == 'h1' and node.text() == f'{number} Previous Versions' for node in elements) or
+            not any('siteBienniumSessionName' in (node.attrs.get('class') or '').split() and node.text() == session_label
+                    for node in elements)):
+        raise ValueError('Could not verify the bill version index')
+    versions = {}
+    for anchor, url in links_from_elements(elements):
+        label = re.fullmatch(rf'{number} (Original|V([2-9]|[1-9]\d+))', anchor.text(), re.I)
+        if not label:
+            continue
+        path = parse_qs(urlsplit(url).query).get('path', [''])[0]
+        index = int(label[2]) if label[2] else 1
+        if index in versions or not re.fullmatch(rf'/Bills/{session}/Public/{number}/{number}[^/]*\.pdf', path, re.I):
+            raise ValueError('Unexpected official bill version link')
+        versions[index] = {'label': f'Version {index}' if label[2] else 'As filed', 'url': url}
+    if not versions or sorted(versions) != list(range(1, len(versions) + 1)):
+        raise ValueError('The version index does not contain a complete series')
+    return [versions[index] for index in sorted(versions)]
+
+
+def enrich_bill_text(bill, request, reviewed, previous, *, session=SESSION, session_label=SESSION_LABEL):
+    number = bill['number']
+    versions = []
+    if url := bill.get('versionHistoryUrl'):
+        versions = parse_versions(request.get(url).decode('utf-8-sig'), number, session, session_label)
+    edited = any(re.search(r'amendment.*\badopted\b|engross|substitute', action['action'] or '', re.I)
+                 for action in bill['actions'])
+    filed_url = versions[0]['url'] if versions else (None if edited else bill['textUrl'])
+    bodies = {}
+
+    def pdf(url):
+        if url not in bodies:
+            bodies[url] = read_bill_pdf(request.get(url), number, session)
+        return bodies[url]
+
+    if number in reviewed and filed_url:
+        bill['filedBrief'] = {**reviewed[number], 'kind': 'reviewed', 'textUrl': filed_url}
+    elif previous and (brief := previous.get('filedBrief')) and brief['textUrl'] == filed_url:
+        bill['filedBrief'] = brief
+    elif filed_url:
+        purpose, _, engrossed = pdf(filed_url)
+        if (summary := official_purposes(purpose)) and not engrossed:
+            bill['filedBrief'] = {'kind': 'official-purpose', 'textUrl': filed_url, 'summary': summary}
+
+    prior_revisions = {(entry['before']['url'], entry['after']['url']): entry
+                       for entry in (previous or {}).get('textRevisions', []) if entry['edits'] is not None}
+    if len(versions) > 1:
+        bill['textRevisions'] = revisions = []
+        for before, after in zip(versions, versions[1:]):
+            pair = (before['url'], after['url'])
+            if pair in prior_revisions:
+                revisions.append(prior_revisions[pair])
+                continue
+            try:
+                old, new = (pdf(version['url'])[1] for version in (before, after))
+                edits = compare_body(old, new) if old and new else None
+            except (OSError, RuntimeError, ValueError) as error:
+                if re.search(r'HTTP (?:403|429)\b', str(error)):
+                    raise
+                logging.warning('%s version text unavailable. %s', number, error)
+                edits = None
+            revisions.append({'before': before, 'after': after, 'edits': edits})
 
 
 def calendar_url(start, end):
@@ -414,6 +508,24 @@ def refresh():
         logging.info('Verified %s', number)
 
     calendar = calendar_fields(request, previous.get('calendar'), datetime.now(timezone.utc))
+    reviews = json.loads((ROOT / 'scripts' / f'filed-briefs-{SESSION}.json').read_text(encoding='utf-8'))
+    prior_bills = {bill['number']: bill for bill in previous.get('bills', [])}
+    text_source_blocked = False
+    for bill in bills:
+        prior = prior_bills.get(bill['number'])
+        if prior and prior.get('versionHistoryUrl') == bill.get('versionHistoryUrl') and prior['textUrl'] == bill['textUrl']:
+            # Version URLs are explicit archive documents. The unversioned PDF can change after a new action.
+            if bill.get('versionHistoryUrl') or prior['actions'] == bill['actions']:
+                for field in ('filedBrief', 'textRevisions'):
+                    if field in prior:
+                        bill[field] = prior[field]
+        if text_source_blocked:
+            continue
+        try:
+            enrich_bill_text(bill, request, reviews, prior)
+        except (OSError, RuntimeError, ValueError) as error:
+            logging.warning('%s bill text unavailable. %s', bill['number'], error)
+            text_source_blocked = bool(re.search(r'HTTP (?:403|429)\b', str(error)))
     write_json(OUTPUT, {
         'session': SESSION,
         'checkedAt': datetime.now(timezone.utc).isoformat(timespec='milliseconds'),
