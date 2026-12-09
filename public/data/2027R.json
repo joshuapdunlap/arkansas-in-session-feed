@@ -1,6 +1,6 @@
 {
   "session": "2027R",
-  "checkedAt": "2026-12-08T10:53:33.310+00:00",
+  "checkedAt": "2026-12-09T11:13:57.083+00:00",
   "bills": [
     {
       "number": "HB1004",
@@ -360,6 +360,27 @@
       ]
     },
     {
+      "number": "HB1021",
+      "title": "TO CREATE THE ARKANSAS MILITARY SKILLS CREDENTIALING ACT.",
+      "status": "House -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=HB1021",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1021.pdf",
+      "leadSponsor": "Stetson Painter",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "House",
+          "date": "2026-12-08",
+          "time": "12:07:02 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ]
+    },
+    {
       "number": "SB2",
       "title": "TO REPEAL THE GENERATING ARKANSAS JOBS ACT OF 2025.",
       "status": "Senate -- Filed",
@@ -571,19 +592,11 @@
     }
   ],
   "calendar": {
-    "checkedAt": "2026-12-08T10:53:33.310+00:00",
-    "startDate": "2026-12-07",
-    "endDate": "2026-12-20",
-    "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-07&meetingEndDate=2026-12-20&nonleg=0#meetingsAnchor",
+    "checkedAt": "2026-12-09T11:13:57.083+00:00",
+    "startDate": "2026-12-08",
+    "endDate": "2026-12-21",
+    "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-08&meetingEndDate=2026-12-21&nonleg=0#meetingsAnchor",
     "meetings": [
-      {
-        "date": "2026-12-07",
-        "title": "HOUSE LEGISLATIVE INSTITUTE",
-        "time": "All Day",
-        "location": "House Chamber",
-        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-07&meetingEndDate=2026-12-07&nonleg=0#meetingsAnchor",
-        "agendaUrl": null
-      },
       {
         "date": "2026-12-08",
         "title": "HOUSE LEGISLATIVE INSTITUTE",
@@ -670,7 +683,7 @@
         "time": "1:30 PM",
         "location": "Room A, MAC",
         "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-15&meetingEndDate=2026-12-15&nonleg=0#meetingsAnchor",
-        "agendaUrl": null
+        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F010%2F28092%2F28092.pdf"
       },
       {
         "date": "2026-12-15",
@@ -678,7 +691,7 @@
         "time": "3:00 PM",
         "location": "Room B, MAC",
         "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-15&meetingEndDate=2026-12-15&nonleg=0#meetingsAnchor",
-        "agendaUrl": null
+        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F081%2F28055%2F28055.pdf"
       },
       {
         "date": "2026-12-16",
@@ -687,6 +700,14 @@
         "location": "Room B, MAC",
         "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-16&meetingEndDate=2026-12-16&nonleg=0#meetingsAnchor",
         "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F051%2F28127%2F28127.pdf"
+      },
+      {
+        "date": "2026-12-16",
+        "title": "ARKANSAS LEGISLATIVE BLACK CAUCUS",
+        "time": "10:00 AM",
+        "location": "Room 171",
+        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-16&meetingEndDate=2026-12-16&nonleg=0#meetingsAnchor",
+        "agendaUrl": null
       },
       {
         "date": "2026-12-16",
@@ -719,6 +740,14 @@
         "location": "Room A, MAC",
         "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-17&meetingEndDate=2026-12-17&nonleg=0#meetingsAnchor",
         "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F040%2F28078%2F28078.pdf"
+      },
+      {
+        "date": "2026-12-17",
+        "title": "ALC-EXECUTIVE SUBCOMMITTEE",
+        "time": "12:00 PM",
+        "location": "Room B, MAC",
+        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-17&meetingEndDate=2026-12-17&nonleg=0#meetingsAnchor",
+        "agendaUrl": null
       },
       {
         "date": "2026-12-17",
