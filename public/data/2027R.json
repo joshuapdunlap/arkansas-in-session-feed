@@ -1,6 +1,6 @@
 {
   "session": "2027R",
-  "checkedAt": "2026-12-09T22:16:52.548+00:00",
+  "checkedAt": "2026-12-10T14:24:56.226+00:00",
   "bills": [
     {
       "number": "HB1004",
@@ -539,6 +539,36 @@
       }
     },
     {
+      "number": "HB1022",
+      "title": "TO AMEND THE LAW CONCERNING PROPERTY TAXES; TO EXEMPT CERTAIN PROPERTY FROM TAXATION; AND TO EXEMPT THE HOMESTEAD OF PERSONS AGED SIXTY-FIVE OR OLDER FROM PROPERTY TAX IN CERTAIN CIRCUMSTANCES.",
+      "status": "House -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=HB1022",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1022.pdf",
+      "leadSponsor": "Trey Steimel",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "House",
+          "date": "2026-12-09",
+          "time": "5:15:04 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ],
+      "filedBrief": {
+        "kind": "official-purpose",
+        "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1022.pdf",
+        "summary": [
+          "AN ACT TO AMEND THE LAW CONCERNING PROPERTY TAXES",
+          "TO EXEMPT CERTAIN PROPERTY FROM TAXATION",
+          "TO EXEMPT THE HOMESTEAD OF PERSONS AGED SIXTY-FIVE OR OLDER FROM PROPERTY TAX IN CERTAIN CIRCUMSTANCES"
+        ]
+      }
+    },
+    {
       "number": "SB2",
       "title": "TO REPEAL THE GENERATING ARKANSAS JOBS ACT OF 2025.",
       "status": "Senate -- Filed",
@@ -835,19 +865,11 @@
     }
   ],
   "calendar": {
-    "checkedAt": "2026-12-09T22:16:52.547+00:00",
-    "startDate": "2026-12-08",
-    "endDate": "2026-12-21",
-    "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-08&meetingEndDate=2026-12-21&nonleg=0#meetingsAnchor",
+    "checkedAt": "2026-12-10T14:24:55.171+00:00",
+    "startDate": "2026-12-09",
+    "endDate": "2026-12-22",
+    "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-09&meetingEndDate=2026-12-22&nonleg=0#meetingsAnchor",
     "meetings": [
-      {
-        "date": "2026-12-08",
-        "title": "HOUSE LEGISLATIVE INSTITUTE",
-        "time": "All Day",
-        "location": "House Chamber",
-        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-08&meetingEndDate=2026-12-08&nonleg=0#meetingsAnchor",
-        "agendaUrl": null
-      },
       {
         "date": "2026-12-09",
         "title": "HOUSE LEGISLATIVE INSTITUTE",
