@@ -1,6 +1,6 @@
 {
   "session": "2027R",
-  "checkedAt": "2026-12-11T14:58:34.659+00:00",
+  "checkedAt": "2026-12-12T14:45:08.535+00:00",
   "bills": [
     {
       "number": "HB1004",
@@ -893,19 +893,11 @@
     }
   ],
   "calendar": {
-    "checkedAt": "2026-12-11T14:58:33.822+00:00",
-    "startDate": "2026-12-10",
-    "endDate": "2026-12-23",
-    "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-10&meetingEndDate=2026-12-23&nonleg=0#meetingsAnchor",
+    "checkedAt": "2026-12-12T14:45:08.535+00:00",
+    "startDate": "2026-12-11",
+    "endDate": "2026-12-24",
+    "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-11&meetingEndDate=2026-12-24&nonleg=0#meetingsAnchor",
     "meetings": [
-      {
-        "date": "2026-12-10",
-        "title": "HOUSE LEGISLATIVE INSTITUTE",
-        "time": "All Day",
-        "location": "House Chamber",
-        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-10&meetingEndDate=2026-12-10&nonleg=0#meetingsAnchor",
-        "agendaUrl": null
-      },
       {
         "date": "2026-12-11",
         "title": "PUBLIC HEALTH, WELFARE AND LABOR COMMITTEE - SENATE AND HOUSE",
@@ -992,7 +984,7 @@
         "time": "10:00 AM",
         "location": "Room 171",
         "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-16&meetingEndDate=2026-12-16&nonleg=0#meetingsAnchor",
-        "agendaUrl": null
+        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F949%2F28148%2F28148.pdf"
       },
       {
         "date": "2026-12-16",
@@ -1063,6 +1055,22 @@
         "title": "ARKANSAS LEGISLATIVE COUNCIL (ALC)",
         "time": "9:00 AM",
         "location": "Room A, MAC",
+        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-18&meetingEndDate=2026-12-18&nonleg=0#meetingsAnchor",
+        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F000%2F28147%2F28147.pdf"
+      },
+      {
+        "date": "2026-12-18",
+        "title": "SENATE EFFICIENCY",
+        "time": "Upon Adjournment of Senate Business Meeting",
+        "location": "Room 309",
+        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-18&meetingEndDate=2026-12-18&nonleg=0#meetingsAnchor",
+        "agendaUrl": null
+      },
+      {
+        "date": "2026-12-18",
+        "title": "SENATE BUSINESS MEETING",
+        "time": "15 Minutes Upon Adjournment of ALC",
+        "location": "Senate Chamber",
         "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-18&meetingEndDate=2026-12-18&nonleg=0#meetingsAnchor",
         "agendaUrl": null
       }
