@@ -1,6 +1,6 @@
 {
   "session": "2027R",
-  "checkedAt": "2026-12-15T19:31:14.070+00:00",
+  "checkedAt": "2026-12-17T05:46:44.268+00:00",
   "bills": [
     {
       "number": "HB1004",
@@ -776,6 +776,85 @@
       }
     },
     {
+      "number": "HB1030",
+      "title": "TO ESTABLISH THE MEDICAID REIMBURSEMENT RATE REVIEW ACT OF 2027; TO PROVIDE FOR ANNUAL MEDICAID REIMBURSEMENT RATE REVIEWS OF MEDICAID REIMBURSEMENT RATES AND METHODOLOGIES; AND TO DECLARE AN EMERGENCY.",
+      "status": "House -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=HB1030",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1030.pdf",
+      "leadSponsor": "Andrew Collins",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "House",
+          "date": "2026-12-16",
+          "time": "2:55:57 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ],
+      "filedBrief": {
+        "kind": "official-purpose",
+        "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1030.pdf",
+        "summary": [
+          "AN ACT TO ESTABLISH THE MEDICAID REIMBURSEMENT RATE REVIEW ACT OF 2027",
+          "TO PROVIDE FOR ANNUAL MEDICAID REIMBURSEMENT RATE REVIEWS OF MEDICAID REIMBURSEMENT RATES AND METHODOLOGIES",
+          "TO DECLARE AN EMERGENCY"
+        ]
+      }
+    },
+    {
+      "number": "HB1031",
+      "title": "TO CLARIFY THE CERTIFYING AUTHORITY OF ADVANCED PRACTICE REGISTERED NURSES AND PHYSICIAN ASSISTANTS.",
+      "status": "House -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=HB1031",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1031.pdf",
+      "leadSponsor": "Andrew Collins",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "House",
+          "date": "2026-12-16",
+          "time": "3:00:27 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ],
+      "filedBrief": {
+        "kind": "official-purpose",
+        "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1031.pdf",
+        "summary": [
+          "AN ACT TO CLARIFY THE CERTIFYING AUTHORITY OF ADVANCED PRACTICE REGISTERED NURSES AND PHYSICIAN ASSISTANTS"
+        ]
+      }
+    },
+    {
+      "number": "HJR1001",
+      "title": "AN AMENDMENT TO THE ARKANSAS CONSTITUTION TO CREATE THE ARKANSAS TAXPAYER BILL OF RIGHTS.",
+      "status": "House -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=HJR1001",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHJR1001.pdf",
+      "leadSponsor": "Wayne Long",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "House",
+          "date": "2026-12-15",
+          "time": "2:14:33 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ]
+    },
+    {
       "number": "SB2",
       "title": "TO REPEAL THE GENERATING ARKANSAS JOBS ACT OF 2025.",
       "status": "Senate -- Filed",
@@ -1099,78 +1178,43 @@
           "TO CREATE AN ANNUAL GUARANTEED-ISSUE \"BIRTHDAY RULE\" ENROLLMENT RIGHT FOR CERTAIN MEDICARE SUPPLEMENT POLICYHOLDERS"
         ]
       }
+    },
+    {
+      "number": "SB13",
+      "title": "TO ESTABLISH ENHANCED PUBLIC NOTIFICATION REQUIREMENTS FOR DATA CENTERS; AND TO PROVIDE OPPORTUNITIES FOR PUBLIC INPUT.",
+      "status": "Senate -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=SB13",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FSB13.pdf",
+      "leadSponsor": "Tara Shephard",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "Senate",
+          "date": "2026-12-15",
+          "time": "1:39:43 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ],
+      "filedBrief": {
+        "kind": "official-purpose",
+        "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FSB13.pdf",
+        "summary": [
+          "AN ACT TO ESTABLISH ENHANCED PUBLIC NOTIFICATION REQUIREMENTS FOR PROPOSED DATA CENTERS AND EXPANSIONS OF EXISTING DATA CENTERS",
+          "TO PROVIDE OPPORTUNITIES FOR PUBLIC INPUT"
+        ]
+      }
     }
   ],
   "calendar": {
-    "checkedAt": "2026-12-15T19:31:06.921+00:00",
-    "startDate": "2026-12-14",
-    "endDate": "2026-12-27",
-    "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-14&meetingEndDate=2026-12-27&nonleg=0#meetingsAnchor",
+    "checkedAt": "2026-12-17T05:46:37.562+00:00",
+    "startDate": "2026-12-16",
+    "endDate": "2026-12-29",
+    "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-16&meetingEndDate=2026-12-29&nonleg=0#meetingsAnchor",
     "meetings": [
-      {
-        "date": "2026-12-14",
-        "title": "* CHRISTMAS IN THE CAPITOL TOY DRIVE",
-        "time": "10:00 AM",
-        "location": "OSC",
-        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-14&meetingEndDate=2026-12-14&nonleg=0#meetingsAnchor",
-        "agendaUrl": null
-      },
-      {
-        "date": "2026-12-14",
-        "title": "ALC - HOSPITAL, MEDICAID, & DEVELOPMENTAL DISABILITIES STUDY SUBCOMMITTEE",
-        "time": "10:30 AM",
-        "location": "Room A, MAC",
-        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-14&meetingEndDate=2026-12-14&nonleg=0#meetingsAnchor",
-        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F083%2F28130%2F28130.pdf"
-      },
-      {
-        "date": "2026-12-14",
-        "title": "JUDICIARY COMMITTEE - SENATE AND HOUSE",
-        "time": "1:00 PM",
-        "location": "Ouachita River Correctional Unit, 100 Walco Lane, Malvern",
-        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-14&meetingEndDate=2026-12-14&nonleg=0#meetingsAnchor",
-        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F420%2F28076%2F28076.pdf"
-      },
-      {
-        "date": "2026-12-14",
-        "title": "ALC - CLAIMS REVIEW/LITIGATION REPORTS OVERSIGHT",
-        "time": "1:30 PM",
-        "location": "Room A, MAC",
-        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-14&meetingEndDate=2026-12-14&nonleg=0#meetingsAnchor",
-        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F004%2F28064%2F28064.pdf"
-      },
-      {
-        "date": "2026-12-14",
-        "title": "ALC-GAME & FISH/STATE POLICE",
-        "time": "3:00 PM",
-        "location": "Room B, MAC",
-        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-14&meetingEndDate=2026-12-14&nonleg=0#meetingsAnchor",
-        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F008%2F28084%2F28084.pdf"
-      },
-      {
-        "date": "2026-12-15",
-        "title": "ALC - PEER",
-        "time": "10:00 AM",
-        "location": "Room A, MAC",
-        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-15&meetingEndDate=2026-12-15&nonleg=0#meetingsAnchor",
-        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F020%2F28083%2F28083.pdf"
-      },
-      {
-        "date": "2026-12-15",
-        "title": "ALC - REVIEW",
-        "time": "1:30 PM",
-        "location": "Room A, MAC",
-        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-15&meetingEndDate=2026-12-15&nonleg=0#meetingsAnchor",
-        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F010%2F28092%2F28092.pdf"
-      },
-      {
-        "date": "2026-12-15",
-        "title": "ALC-HIGHWAY COMMISSION REVIEW AND ADVISORY SUBCOMMITTEE",
-        "time": "3:00 PM",
-        "location": "Room B, MAC",
-        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-15&meetingEndDate=2026-12-15&nonleg=0#meetingsAnchor",
-        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F081%2F28055%2F28055.pdf"
-      },
       {
         "date": "2026-12-16",
         "title": "ALC-MEDICAL MARIJUANA OVERSIGHT SUBCOMMITTEE",
