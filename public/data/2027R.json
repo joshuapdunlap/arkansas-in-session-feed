@@ -1,6 +1,6 @@
 {
   "session": "2027R",
-  "checkedAt": "2026-12-17T05:46:44.268+00:00",
+  "checkedAt": "2026-12-18T05:14:33.351+00:00",
   "bills": [
     {
       "number": "HB1004",
@@ -834,6 +834,64 @@
       }
     },
     {
+      "number": "HB1032",
+      "title": "TO CREATE THE ARKANSAS FARM AND FOOD PROTECTION ACT; AND TO PROHIBIT CULTIVATED FOOD PRODUCTS.",
+      "status": "House -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=HB1032",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1032.pdf",
+      "leadSponsor": "DeAnn Vaught",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "House",
+          "date": "2026-12-17",
+          "time": "11:12:13 AM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ],
+      "filedBrief": {
+        "kind": "official-purpose",
+        "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1032.pdf",
+        "summary": [
+          "AN ACT TO CREATE THE ARKANSAS FARM AND FOOD PROTECTION ACT",
+          "TO PROHIBIT CULTIVATED FOOD PRODUCTS"
+        ]
+      }
+    },
+    {
+      "number": "HB1033",
+      "title": "TO AMEND THE LAW CONCERNING THE NET OPERATING LOSS INCOME TAX DEDUCTION; AND TO INCREASE THE CARRY-FORWARD PERIOD FOR THE NET OPERATING LOSS INCOME TAX DEDUCTION.",
+      "status": "House -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=HB1033",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1033.pdf",
+      "leadSponsor": "David Ray",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "House",
+          "date": "2026-12-17",
+          "time": "11:15:01 AM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ],
+      "filedBrief": {
+        "kind": "official-purpose",
+        "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1033.pdf",
+        "summary": [
+          "AN ACT TO AMEND THE LAW CONCERNING THE NET OPERATING LOSS INCOME TAX DEDUCTION",
+          "TO INCREASE THE CARRY- FORWARD PERIOD FOR THE NET OPERATING LOSS INCOME TAX DEDUCTION"
+        ]
+      }
+    },
+    {
       "number": "HJR1001",
       "title": "AN AMENDMENT TO THE ARKANSAS CONSTITUTION TO CREATE THE ARKANSAS TAXPAYER BILL OF RIGHTS.",
       "status": "House -- Filed",
@@ -1210,51 +1268,11 @@
     }
   ],
   "calendar": {
-    "checkedAt": "2026-12-17T05:46:37.562+00:00",
-    "startDate": "2026-12-16",
-    "endDate": "2026-12-29",
-    "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-16&meetingEndDate=2026-12-29&nonleg=0#meetingsAnchor",
+    "checkedAt": "2026-12-18T05:14:30.313+00:00",
+    "startDate": "2026-12-17",
+    "endDate": "2026-12-30",
+    "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-17&meetingEndDate=2026-12-30&nonleg=0#meetingsAnchor",
     "meetings": [
-      {
-        "date": "2026-12-16",
-        "title": "ALC-MEDICAL MARIJUANA OVERSIGHT SUBCOMMITTEE",
-        "time": "9:00 AM",
-        "location": "Room B, MAC",
-        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-16&meetingEndDate=2026-12-16&nonleg=0#meetingsAnchor",
-        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F051%2F28127%2F28127.pdf"
-      },
-      {
-        "date": "2026-12-16",
-        "title": "ARKANSAS LEGISLATIVE BLACK CAUCUS",
-        "time": "10:00 AM",
-        "location": "Room 171",
-        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-16&meetingEndDate=2026-12-16&nonleg=0#meetingsAnchor",
-        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F949%2F28148%2F28148.pdf"
-      },
-      {
-        "date": "2026-12-16",
-        "title": "ALC - PERSONNEL",
-        "time": "1:30 PM",
-        "location": "Room A, MAC",
-        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-16&meetingEndDate=2026-12-16&nonleg=0#meetingsAnchor",
-        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F060%2F28137%2F28137.pdf"
-      },
-      {
-        "date": "2026-12-16",
-        "title": "ALC - LOTTERY OVERSIGHT SUBCOMMITTEE",
-        "time": "3:00 PM",
-        "location": "Room B, MAC",
-        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-16&meetingEndDate=2026-12-16&nonleg=0#meetingsAnchor",
-        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F041%2F28093%2F28093.pdf"
-      },
-      {
-        "date": "2026-12-16",
-        "title": "ALC - STATE INSURANCE PROGRAMS OVERSIGHT SUBCOMMITTEE",
-        "time": "Meeting Cancelled",
-        "location": "Room A, MAC",
-        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-16&meetingEndDate=2026-12-16&nonleg=0#meetingsAnchor",
-        "agendaUrl": null
-      },
       {
         "date": "2026-12-17",
         "title": "ALC - ADMINISTRATIVE RULES",
