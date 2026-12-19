@@ -1,6 +1,6 @@
 {
   "session": "2027R",
-  "checkedAt": "2026-12-18T05:14:33.351+00:00",
+  "checkedAt": "2026-12-19T05:04:17.873+00:00",
   "bills": [
     {
       "number": "HB1004",
@@ -892,6 +892,208 @@
       }
     },
     {
+      "number": "HB1034",
+      "title": "TO CREATE THE ARKANSAS SAFE AND ACCESSIBLE CHANGING STATION ACT.",
+      "status": "House -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=HB1034",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1034.pdf",
+      "leadSponsor": "Jim Wooten",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "House",
+          "date": "2026-12-18",
+          "time": "9:52:30 AM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ],
+      "filedBrief": {
+        "kind": "official-purpose",
+        "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1034.pdf",
+        "summary": [
+          "AN ACT TO CREATE THE ARKANSAS SAFE AND ACCESSIBLE CHANGING STATION ACT",
+          "TO ENSURE THE ACCESSIBILITY OF CHANGING STATIONS BY CAREGIVERS, PARENTS, AND INDIVIDUALS REQUIRING DEPENDENT CARE"
+        ]
+      }
+    },
+    {
+      "number": "HB1035",
+      "title": "TO REMOVE THE REQUIREMENT TO PARTICIPATE IN TRAINING TO RENEW A LICENSE TO CARRY A CONCEALED HANDGUN; AND TO REMOVE THE REQUIREMENT TO CARRY A PHYSICAL LICENSE TO CARRY A CONCEALED HANDGUN.",
+      "status": "House -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=HB1035",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1035.pdf",
+      "leadSponsor": "Jim Wooten",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "House",
+          "date": "2026-12-18",
+          "time": "9:55:15 AM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ],
+      "filedBrief": {
+        "kind": "official-purpose",
+        "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1035.pdf",
+        "summary": [
+          "AN ACT CONCERNING A LICENSE TO CARRY A CONCEALED HANDGUN",
+          "TO REMOVE THE REQUIREMENT TO PARTICIPATE IN TRAINING TO RENEW A LICENSE TO CARRY A CONCEALED HANDGUN",
+          "TO REMOVE THE REQUIREMENT TO CARRY A PHYSICAL LICENSE TO CARRY A CONCEALED HANDGUN"
+        ]
+      }
+    },
+    {
+      "number": "HB1036",
+      "title": "TO CLARIFY THE USE OF INSURANCE PROCEEDS.",
+      "status": "House -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=HB1036",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1036.pdf",
+      "leadSponsor": "Cameron Cooper",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "House",
+          "date": "2026-12-18",
+          "time": "10:19:11 AM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ],
+      "filedBrief": {
+        "kind": "official-purpose",
+        "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1036.pdf",
+        "summary": [
+          "AN ACT TO CLARIFY THE USE OF INSURANCE PROCEEDS"
+        ]
+      }
+    },
+    {
+      "number": "HB1037",
+      "title": "TO DESIGNATE THE CHICKAMAUGA NATION AS A STATE-RECOGNIZED TRIBE.",
+      "status": "House -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=HB1037",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1037.pdf",
+      "leadSponsor": "Jim Wooten",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "House",
+          "date": "2026-12-18",
+          "time": "11:54:46 AM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ],
+      "filedBrief": {
+        "kind": "official-purpose",
+        "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1037.pdf",
+        "summary": [
+          "AN ACT TO DESIGNATE THE CHICKAMAUGA NATION AS A STATE-RECOGNIZED TRIBE"
+        ]
+      }
+    },
+    {
+      "number": "HB1038",
+      "title": "TO CREATE THE SAFETY NET FRAUD PREVENTION ACT.",
+      "status": "House -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=HB1038",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1038.pdf",
+      "leadSponsor": "Kendon Underwood",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "House",
+          "date": "2026-12-18",
+          "time": "12:18:50 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ],
+      "filedBrief": {
+        "kind": "official-purpose",
+        "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1038.pdf",
+        "summary": [
+          "AN ACT TO CREATE THE SAFETY NET FRAUD PREVENTION ACT",
+          "TO EXPAND PROGRAM INTEGRITY IN WELFARE PROGRAMS",
+          "TO AMEND THE MEDICAID ELIGIBILITY VERIFICATION SYSTEM"
+        ]
+      }
+    },
+    {
+      "number": "HB1039",
+      "title": "TO ENSURE WORK REQUIREMENTS FOR CERTAIN ELIGIBILITY POPULATIONS WITHIN THE ARKANSAS MEDICAID PROGRAM AS REQUIRED BY FEDERAL LAW.",
+      "status": "House -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=HB1039",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1039.pdf",
+      "leadSponsor": "Kendon Underwood",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "House",
+          "date": "2026-12-18",
+          "time": "12:21:02 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ],
+      "filedBrief": {
+        "kind": "official-purpose",
+        "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1039.pdf",
+        "summary": [
+          "AN ACT TO ENSURE WORK REQUIREMENTS FOR CERTAIN ELIGIBILITY POPULATIONS WITHIN THE ARKANSAS MEDICAID PROGRAM AS REQUIRED BY FEDERAL LAW"
+        ]
+      }
+    },
+    {
+      "number": "HB1040",
+      "title": "TO CREATE THE CRIMINAL OFFENSE OF UNAUTHORIZED OPERATION OF AN UNMANNED AIRCRAFT SYSTEM OVER OR IN CLOSE PROXIMITY TO A MILITARY INSTALLATION; AND TO DECLARE AN EMERGENCY.",
+      "status": "House -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=HB1040",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1040.pdf",
+      "leadSponsor": "David Ray",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "House",
+          "date": "2026-12-18",
+          "time": "12:43:15 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ],
+      "filedBrief": {
+        "kind": "official-purpose",
+        "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FHB1040.pdf",
+        "summary": [
+          "AN ACT TO CREATE THE CRIMINAL OFFENSE OF UNAUTHORIZED OPERATION OF AN UNMANNED AIRCRAFT SYSTEM OVER OR IN CLOSE PROXIMITY TO A MILITARY INSTALLATION",
+          "TO DECLARE AN EMERGENCY"
+        ]
+      }
+    },
+    {
       "number": "HJR1001",
       "title": "AN AMENDMENT TO THE ARKANSAS CONSTITUTION TO CREATE THE ARKANSAS TAXPAYER BILL OF RIGHTS.",
       "status": "House -- Filed",
@@ -1268,51 +1470,11 @@
     }
   ],
   "calendar": {
-    "checkedAt": "2026-12-18T05:14:30.313+00:00",
-    "startDate": "2026-12-17",
-    "endDate": "2026-12-30",
-    "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-17&meetingEndDate=2026-12-30&nonleg=0#meetingsAnchor",
+    "checkedAt": "2026-12-19T05:04:09.798+00:00",
+    "startDate": "2026-12-18",
+    "endDate": "2026-12-31",
+    "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-18&meetingEndDate=2026-12-31&nonleg=0#meetingsAnchor",
     "meetings": [
-      {
-        "date": "2026-12-17",
-        "title": "ALC - ADMINISTRATIVE RULES",
-        "time": "10:00 AM",
-        "location": "Room A, MAC",
-        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-17&meetingEndDate=2026-12-17&nonleg=0#meetingsAnchor",
-        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F040%2F28078%2F28078.pdf"
-      },
-      {
-        "date": "2026-12-17",
-        "title": "ALC-EXECUTIVE SUBCOMMITTEE",
-        "time": "12:00 PM",
-        "location": "Room B, MAC",
-        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-17&meetingEndDate=2026-12-17&nonleg=0#meetingsAnchor",
-        "agendaUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F045%2F28150%2F28150.pdf"
-      },
-      {
-        "date": "2026-12-17",
-        "title": "ALC - OCCUPATIONAL LICENSING REVIEW SUBCOMMITTEE",
-        "time": "Meeting Cancelled",
-        "location": null,
-        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-17&meetingEndDate=2026-12-17&nonleg=0#meetingsAnchor",
-        "agendaUrl": null
-      },
-      {
-        "date": "2026-12-17",
-        "title": "ENERGY - JOINT",
-        "time": "Meeting Cancelled",
-        "location": null,
-        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-17&meetingEndDate=2026-12-17&nonleg=0#meetingsAnchor",
-        "agendaUrl": null
-      },
-      {
-        "date": "2026-12-17",
-        "title": "ALC - HOSPITAL, MEDICAID, & DEVELOPMENTAL DISABILITIES STUDY SUBCOMMITTEE",
-        "time": "Meeting Cancelled",
-        "location": "Room A, MAC",
-        "recordUrl": "https://arkleg.state.ar.us/Calendars/Meetings?ddBienniumSession=2027%2F2027R&meetingStartDate=2026-12-17&meetingEndDate=2026-12-17&nonleg=0#meetingsAnchor",
-        "agendaUrl": null
-      },
       {
         "date": "2026-12-18",
         "title": "SENATE RULES, RESOLUTIONS & MEMORIALS",
