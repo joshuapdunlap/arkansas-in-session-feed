@@ -1,6 +1,6 @@
 {
   "session": "2027R",
-  "checkedAt": "2026-12-21T05:31:12.512+00:00",
+  "checkedAt": "2026-12-22T06:41:13.930+00:00",
   "bills": [
     {
       "number": "HB1004",
@@ -1465,6 +1465,64 @@
         "summary": [
           "AN ACT TO ESTABLISH ENHANCED PUBLIC NOTIFICATION REQUIREMENTS FOR PROPOSED DATA CENTERS AND EXPANSIONS OF EXISTING DATA CENTERS",
           "TO PROVIDE OPPORTUNITIES FOR PUBLIC INPUT"
+        ]
+      }
+    },
+    {
+      "number": "SB14",
+      "title": "TO AMEND ARKANSAS LAW CONCERNING THE INDEPENDENT CITIZENS COMMISSION ON SALARIES; AND AMENDING ARKANSAS CONSTITUTION, ARTICLE 19, § 31, UNDER THE AUTHORITY OF THAT SECTION.",
+      "status": "Senate -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=SB14",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FSB14.pdf",
+      "leadSponsor": "Bryan King",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "Senate",
+          "date": "2026-12-21",
+          "time": "1:50:08 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ],
+      "filedBrief": {
+        "kind": "official-purpose",
+        "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FSB14.pdf",
+        "summary": [
+          "AN ACT TO AMEND ARKANSAS LAW CONCERNING THE INDEPENDENT CITIZENS COMMISSION FOR THE PURPOSE OF SETTING SALARIES OF CERTAIN CONSTITUTIONAL OFFICERS",
+          "AMENDING ARKANSAS CONSTITUTION, ARTICLE 19, § 31, UNDER THE AUTHORITY OF THAT SECTION"
+        ]
+      }
+    },
+    {
+      "number": "SB15",
+      "title": "TO AMEND THE DUTIES AND OPERATIONS OF THE INDEPENDENT CITIZENS COMMISSION ESTABLISHED UNDER ARKANSAS CONSTITUTION, ARTICLE 19, § 31 AND AMENDING ARKANSAS CONSTITUTION, ARTICLE 19, § 31, UNDER THE AUTHORITY OF THAT SECTION.",
+      "status": "Senate -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=SB15",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FSB15.pdf",
+      "leadSponsor": "Bryan King",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "Senate",
+          "date": "2026-12-21",
+          "time": "1:50:19 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ],
+      "filedBrief": {
+        "kind": "official-purpose",
+        "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FSB15.pdf",
+        "summary": [
+          "AN ACT TO AMEND THE DUTIES AND OPERATIONS OF THE INDEPENDENT CITIZENS COMMISSION ESTABLISHED UNDER ARKANSAS CONSTITUTION, ARTICLE 19, § 31",
+          "AMENDING ARKANSAS CONSTITUTION, ARTICLE 19, § 31, UNDER THE AUTHORITY OF THAT SECTION"
         ]
       }
     }
