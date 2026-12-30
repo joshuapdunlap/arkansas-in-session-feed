@@ -1,6 +1,6 @@
 {
   "session": "2027R",
-  "checkedAt": "2026-12-29T07:00:36.980+00:00",
+  "checkedAt": "2026-12-30T06:13:17.044+00:00",
   "bills": [
     {
       "number": "HB1004",
@@ -1523,6 +1523,35 @@
         "summary": [
           "AN ACT TO AMEND THE DUTIES AND OPERATIONS OF THE INDEPENDENT CITIZENS COMMISSION ESTABLISHED UNDER ARKANSAS CONSTITUTION, ARTICLE 19, § 31",
           "AMENDING ARKANSAS CONSTITUTION, ARTICLE 19, § 31, UNDER THE AUTHORITY OF THAT SECTION"
+        ]
+      }
+    },
+    {
+      "number": "SB16",
+      "title": "TO AMEND LAW CONCERNING RETIREMENT BENEFITS; AND TO PROHIBIT COLLECTION OF BENEFITS BY MEMBERS, RETIRANTS, OR BENEFICIARIES OF PUBLIC EMPLOYEE RETIREMENT SYSTEMS WHO ARE CONVICTED OF CERTAIN OFFENSES.",
+      "status": "Senate -- Filed",
+      "recordUrl": "https://arkleg.state.ar.us/Bills/Detail?ddBienniumSession=2027%2F2027R&id=SB16",
+      "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FSB16.pdf",
+      "leadSponsor": "Mark Johnson",
+      "additionalSponsors": null,
+      "committee": null,
+      "committeeReferrals": [],
+      "actions": [
+        {
+          "chamber": "Senate",
+          "date": "2026-12-29",
+          "time": "3:06:18 PM",
+          "action": "Filed",
+          "vote": null,
+          "voteUrl": null
+        }
+      ],
+      "filedBrief": {
+        "kind": "official-purpose",
+        "textUrl": "https://arkleg.state.ar.us/Home/FTPDocument?path=%2FBills%2F2027R%2FPublic%2FSB16.pdf",
+        "summary": [
+          "AN ACT TO THE AMEND LAW CONCERNING RETIREMENT BENEFITS",
+          "TO PROHIBIT COLLECTION OF BENEFITS BY MEMBERS, RETIRANTS, OR BENEFICIARIES OF PUBLIC EMPLOYEE RETIREMENT SYSTEMS WHO ARE CONVICTED OF CERTAIN OFFENSES"
         ]
       }
     }
